@@ -5,17 +5,25 @@ public class Player : MonoBehaviour
 {
     public float speed = 5f;
     InputAction moveAction;
+    Rigidbody2D rb;
+    Vector2 movement;
 
     void Start() {
 
+        rb = GetComponent<Rigidbody2D>(); 
         moveAction = InputSystem.actions.FindAction("Move");
         moveAction.Enable();
     }
 
     void Update() {
 
-        Vector2 movement = moveAction.ReadValue<Vector2>();
-        transform.Translate(movement * speed * Time.deltaTime);
+        movement = moveAction.ReadValue<Vector2>();
+
+    }
+
+    void FixedUpdate() {
+	
+	rb.linearVelocity = movement * speed;
     }
     
 }
