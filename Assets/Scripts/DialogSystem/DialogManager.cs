@@ -122,7 +122,7 @@ public class DialogManager : MonoBehaviour
 
 		TMP_FontAsset font = actor.font != null ? actor.font : defaultFont;
 
-		nameText.text = actor.name;
+		nameText.text = actor.displayName;
 		nameText.color = actor.fontColor;
 		nameText.font = font;
 		dialogueText.color = actor.fontColor;
