@@ -4,7 +4,9 @@ A 2D game made with Unity, developed both as a learning project and as a portfol
 
 > **Work in progress:** the current focus is on mechanics. Art and sound will come later, so everything you see is placeholder.
 
-![Interaction](docs/gifs/interactions.gif)
+<p align="center">
+  <img src="docs/gifs/interactions.gif" alt="Movement" width="500">
+</p>
 
 ## Implemented
 
@@ -50,3 +52,6 @@ Built from scratch.
 1. Clone the repository.
 2. Open it with Unity `6000.5.4f1`.
 3. Open `Assets/Scenes/Hub.unity` and press Play.
+
+## Assets
+- [Underwood Champion Font](https://www.1001freefonts.com/underwood-champion.font)
