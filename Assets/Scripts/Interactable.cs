@@ -1,14 +1,14 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class Interactable : MonoBehaviour
+public abstract class Interactable : MonoBehaviour
 {
 	private bool _playerIsTouching = false;
 
 
 	void Update() {
 
-		if (_playerIsTouching && Keyboard.current.xKey.wasPressedThisFrame) {
+		if (_playerIsTouching && !DialogManager.Instance.IsRunning && Keyboard.current.xKey.wasPressedThisFrame) {
 			React();
 		}
 
@@ -28,8 +28,5 @@ public class Interactable : MonoBehaviour
 	UIManager.Instance.InteractionTip(false);
     }
 
-    private void  React() {
-
-	    Debug.Log("Interacted with me!!");
-    }
+    protected abstract void React();
 }

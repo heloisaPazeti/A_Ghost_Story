@@ -23,7 +23,8 @@ public class Player : MonoBehaviour
 
     void FixedUpdate() {
 	
-	rb.linearVelocity = movement * speed;
+	    if (!DialogManager.Instance.IsRunning)
+		rb.linearVelocity = movement * speed;
     }
     
 }

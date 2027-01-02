@@ -1,0 +1,15 @@
+{
+	"lines": [
+		{"name": "G", "expression": 0, "writing_speed": 0.01, "text": "O que você está fazendo?" },
+		{"name": "33", "expression": 0, "writing_speed": 0.01, "text": "Eu acho que isso são chamados de <i>origamis</i>, senhor!" },
+		{"name": "G", "expression": 1, "writing_speed": 0.01, "text": "Você não devia estar..." },
+		{"name": "G", "expression": 1, "writing_speed": 0.05, "text": "T R A B A L H A N D O ?" },
+		{"name": "33", "expression": 0, "writing_speed": 0.01, "text": "Mas ... senhor ... Nós não temos trabalho!" },
+		{"name": "G", "expression": 0, "writing_speed": 0.01, "text": ". . . " },	
+		{"name": "G", "expression": 0, "writing_speed": 0.01, "text": ". . . . "},	
+		{"name": "G", "expression": 0, "writing_speed": 0.01, "text": ". . . . ." },
+		{"name": "G", "expression": 0, "writing_speed": 0.01, "text": "Você tem mais papel ai? "}
+	]
+
+}
+

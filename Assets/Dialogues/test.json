@@ -1,0 +1,6 @@
+{
+  "lines": [
+    { "actor": "G", "expression": 1,"writing_speed": 0.5, "text": "Você <b>finalmente</b> chegou." },
+    { "actor": "G", "expression": 2,"writing_speed": 0.1, "text": "Sabe quem eu sou?" }
+  ]
+}
