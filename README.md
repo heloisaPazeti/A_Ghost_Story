@@ -4,6 +4,8 @@ A 2D game made with Unity, developed both as a learning project and as a portfol
 
 > **Work in progress:** the current focus is on mechanics. Art and sound will come later, so everything you see is placeholder.
 
+![Interaction](docs/gifs/interactions.gif)
+
 ## Implemented
 
 ### Movement
@@ -12,14 +14,10 @@ A 2D game made with Unity, developed both as a learning project and as a portfol
 - Physics-based movement with `Rigidbody2D`, for smooth collisions.
 - Movement is locked while a dialogue is running.
 
-<!-- GIF: movement. Replace this line with: ![Movement](docs/gifs/movement.gif) -->
-
 ### Interaction
 
 - A tip appears when the player touches an interactable object.
 - New kinds of interaction can be added by extending the `Interactable` class.
-
-<!-- GIF: interaction. Replace this line with: ![Interaction](docs/gifs/interaction.gif) -->
 
 ### Dialogue system
 
@@ -30,8 +28,6 @@ Built from scratch.
 - Typewriter effect, with adjustable speed for each line.
 - Rich text support, such as bold, italic and underline.
 - Press **X** to skip the typing effect or go to the next line.
-
-<!-- GIF: dialogue. Replace this line with: ![Dialogue](docs/gifs/dialogue.gif) -->
 
 ## Planned
 
